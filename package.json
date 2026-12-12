@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "core-js": "^3.6.5",
-    "firebase": "^8.2.1",
+    "firebase": "^13.5.0",
     "vue": "^3.0.0"
   },
   "devDependencies": {
